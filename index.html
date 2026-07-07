@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>車両点検レポート</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --text: #1c1c1e;
+    --muted: #6b6b70;
+    --accent: #b8600d;
+    --accent-soft: #fdf1e5;
+    --border: #e6e2dd;
+    --link: #b8600d;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17181a;
+      --text: #ececee;
+      --muted: #a6a8ac;
+      --accent: #f4923a;
+      --accent-soft: #2a2521;
+      --border: #34363a;
+      --link: #f4a259;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Segoe UI", sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+    line-height: 1.85;
+    color: var(--text);
+    background: var(--bg);
+    text-align: center;
+  }
+  h1 { color: var(--accent); font-size: 1.8em; }
+  p.tagline { color: var(--muted); font-size: 1.05em; }
+  nav.links {
+    margin-top: 32px;
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+  }
+  nav.links a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  nav.links a:hover { background: var(--accent-soft); }
+  section.intro {
+    text-align: left;
+    margin-top: 40px;
+  }
+  section.intro h2 {
+    color: var(--accent);
+    font-size: 1.2em;
+    margin-top: 2em;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 6px;
+  }
+  ul.features { padding-left: 1.3em; }
+  ul.features li { margin-bottom: 0.5em; }
+  p.note { color: var(--text); }
+  p.note strong { color: var(--accent); }
+  footer {
+    margin-top: 64px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 0.85em;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+
+<h1>車両点検レポート</h1>
+<p class="tagline">納車前・貸出前・返却時の車両状態を、写真つきで記録。キズ有無のトラブルを防ぐ買い切りアプリ。</p>
+
+<section class="intro">
+  <h2>こんな方へ</h2>
+  <ul class="features">
+    <li>中古車販売・レンタカー・カーシェア・整備の個人事業者の方</li>
+    <li>納車前・貸出前後の車両状態を残し、お客様とのキズ有無トラブルを防ぎたい方</li>
+  </ul>
+
+  <h2>主な機能</h2>
+  <ul class="features">
+    <li>車両ごとに点検履歴を管理（車両カード一覧・車両詳細）</li>
+    <li>種別を「納車前 / 貸出前 / 返却時」から選んで記録</li>
+    <li>外装・内装・タイヤ・灯火・付属品のカテゴリ別チェックリスト。部位ごとに「良好 / 要注意 / キズ・不具合 / 該当なし」で記録</li>
+    <li>部位ごとにメモと写真1枚（任意）を添付。走行距離（km）も記録</li>
+    <li>車両情報・チェック表・写真グリッド・特記事項をまとめたA4縦のPDFを生成</li>
+    <li>作成したPDFは標準の共有シートからメール・保存・印刷などに送信</li>
+    <li>店名・担当者名の既定値を設定画面で登録</li>
+  </ul>
+
+  <h2>データの取り扱い</h2>
+  <p class="note">
+    本アプリはネットワーク通信を行いません。入力・撮影・生成したデータ（車両情報・点検記録・写真・PDF）は
+    <strong>すべて利用者の端末内にのみ保存</strong>され、開発者を含む第三者が取得することはありません。
+    利用者情報・利用データの収集は一切行わず、広告SDK・アクセス解析・トラッキングも組み込んでいません。
+  </p>
+
+  <h2>ご利用にあたって</h2>
+  <p class="note">
+    本アプリは、車両の状態を写真つきで記録するための<strong>民間の記録補助ツール</strong>です。
+    道路運送車両法にもとづく<strong>車検（継続検査）・法定12ヶ月点検・法定24ヶ月点検などの法定点検とは一切関係がなく</strong>、
+    これらの点検・検査を代替・証明するものではありません。本アプリの記録は車両の安全性や整備状態を判定・保証するものではありません。
+    法定点検・整備は、必ず認証・指定を受けた整備工場や有資格者にご依頼ください。
+  </p>
+</section>
+
+<nav class="links">
+  <a href="support.html">サポート</a>
+  <a href="privacy.html">プライバシーポリシー</a>
+</nav>
+
+<footer>車両点検レポート</footer>
+</body>
+</html>
